@@ -1,0 +1,5 @@
+# Markdown keeps its hand-made line breaks, and some of it holds blocks another tool writes.
+*.md
+dist/
+icons/
+package-lock.json

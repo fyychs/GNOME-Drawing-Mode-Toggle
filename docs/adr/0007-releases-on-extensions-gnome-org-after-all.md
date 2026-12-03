@@ -1,0 +1,10 @@
+# 0007: Releases on extensions.gnome.org after all
+
+- **Status:** accepted, 2026-12-02; supersedes 0006, so the decision of 0005 holds again
+- **Context:** ADR 0006 read the review guidelines' rule "Extensions must not be AI-generated" as excluding this extension. Read by its text, the rule does not forbid AI as a development tool; it asks that developers "justify and explain the code they submit, within reason", and it rejects the signs of unreviewed output: unnecessary code, inconsistent style, imaginary APIs, comments written as prompts. The follow-up "An Open Letter to AI for Generating GNOME Shell Extensions" (blogs.gnome.org, 2026-07-27, now part of gjs.guide's best practices) asks that only people who can read, debug and maintain the code upload it: "Publishing on EGO is an agreement to maintain the extension for GNOME users." It is a rule against unreviewed output, not against clean code that agents wrote.
+- **Decision:** We will publish releases on extensions.gnome.org, as ADR 0005 described.
+  - Each release is uploaded by hand after the release run. Builds also go to the shared folder of S31. Installing from source stays the second way. There are no GitHub releases.
+  - Coding agents write the code under human direction and shared rules: tests, small modules, one code form, a linter with zero warnings. A person, not an agent, reviews the code, answers review questions and maintains it.
+  - A written tour through every part of the code and through the review rules is the preparation for review.
+  - Nothing hides where the code comes from.
+- **Consequences:** The code tour is read before the first upload. The code meets the review rules and the open letter's practices, among them no try/catch around calls that cannot throw and no checks for APIs that are guaranteed. extensions.gnome.org sets the integer `version` on upload, and ADR 0004's reason from its review holds again. Should a review reject the extension under the rule, the distribution of ADR 0006 applies: the source in the public repository and `make install`.

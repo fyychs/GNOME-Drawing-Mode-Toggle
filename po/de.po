@@ -1,0 +1,119 @@
+# German translation of Drawing Mode Toggle. Informal "du", terms from docs/GLOSSARY_DE.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: Drawing Mode Toggle\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 16:08+0100\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: prefs.js
+msgid "General"
+msgstr "Allgemein"
+
+#: prefs.js
+msgid "Drawing mode"
+msgstr "Zeichenmodus"
+
+#: prefs.js
+msgid "Drawing mode hides the cursor by switching the desktop’s cursor theme to a transparent one, and brings back the theme below when it ends."
+msgstr "Der Zeichenmodus blendet den Zeiger aus, indem er das Zeigerthema des Desktops auf ein transparentes umstellt, und bringt danach das Thema unten zurück."
+
+#: prefs.js schemas/org.gnome.shell.extensions.drawing-mode-toggle.gschema.xml
+msgid "Show an icon in the top bar"
+msgstr "Symbol in der oberen Leiste zeigen"
+
+#: prefs.js
+msgid "On. A tablet icon shows in the top bar while drawing mode is on."
+msgstr "An. Solange der Zeichenmodus an ist, zeigt die obere Leiste ein Tablet-Symbol."
+
+#: prefs.js
+msgid "Off. Only Quick Settings shows whether drawing mode is on."
+msgstr "Aus. Nur die Schnelleinstellungen zeigen, ob der Zeichenmodus an ist."
+
+#: prefs.js schemas/org.gnome.shell.extensions.drawing-mode-toggle.gschema.xml
+msgid "Cursor theme after drawing mode"
+msgstr "Zeigerthema nach dem Zeichenmodus"
+
+#: prefs.js
+msgid "Shortcut"
+msgstr "Tastenkürzel"
+
+#: prefs.js
+msgid "About"
+msgstr "Info"
+
+#: prefs.js
+msgid "Version"
+msgstr "Version"
+
+#: prefs.js
+msgid "Project page"
+msgstr "Projektseite"
+
+#: drawing/indicator.js
+msgid "Drawing Mode"
+msgstr "Zeichenmodus"
+
+#: drawing/indicator.js
+msgid "Transparent cursor theme missing"
+msgstr "Transparentes Zeigerthema fehlt"
+
+#: drawing/indicator.js
+msgid "Drawing mode on"
+msgstr "Zeichenmodus an"
+
+#: drawing/indicator.js
+msgid "Drawing mode off"
+msgstr "Zeichenmodus aus"
+
+#: drawing/indicator.js
+msgid "Cursor theme missing"
+msgstr "Zeigerthema fehlt"
+
+#: drawing/indicator.js
+msgid "Cursor hidden"
+msgstr "Zeiger ausgeblendet"
+
+#: drawing/indicator.js
+msgid "Cursor visible"
+msgstr "Zeiger sichtbar"
+
+#: shortcut/row.js
+msgid "Turn drawing mode on or off"
+msgstr "Zeichenmodus an- oder ausschalten"
+
+#: shortcut/row.js
+msgid "None"
+msgstr "Keines"
+
+#: shortcut/row.js
+msgid "Remove shortcut"
+msgstr "Tastenkürzel entfernen"
+
+#: shortcut/row.js
+msgid "Press the new shortcut; Esc cancels"
+msgstr "Tastenkürzel drücken; Esc bricht ab"
+
+#: shortcut/row.js
+msgid "Select to change"
+msgstr "Zum Ändern auswählen"
+
+#: schemas/org.gnome.shell.extensions.drawing-mode-toggle.gschema.xml
+msgid "Shortcut for drawing mode"
+msgstr "Tastenkürzel für den Zeichenmodus"
+
+#: schemas/org.gnome.shell.extensions.drawing-mode-toggle.gschema.xml
+msgid "The keyboard shortcut that turns drawing mode on or off anywhere on the desktop."
+msgstr "Das Tastenkürzel, das den Zeichenmodus überall auf dem Desktop an- oder ausschaltet."
+
+#: schemas/org.gnome.shell.extensions.drawing-mode-toggle.gschema.xml
+msgid "The cursor theme that comes back when drawing mode ends."
+msgstr "Das Zeigerthema, das nach dem Zeichenmodus zurückkommt."
+
+#: schemas/org.gnome.shell.extensions.drawing-mode-toggle.gschema.xml
+msgid "Whether the top bar shows a tablet icon while drawing mode is on."
+msgstr "Ob die obere Leiste ein Tablet-Symbol zeigt, solange der Zeichenmodus an ist."

@@ -1,0 +1,22 @@
+{
+  "name": "drawing-mode-toggle",
+  "private": true,
+  "description": "Development tools of the Drawing Mode Toggle GNOME Shell extension; the version lives in metadata.json.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "lint": "prettier --check . && eslint --max-warnings=0 .",
+    "test": "node --test --experimental-test-coverage --test-coverage-exclude='tests/**' --test-coverage-exclude='scripts/**' --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 'tests/**/*.test.js'",
+    "test:shell": "make pack && gjs -m tests/shell/smoke.js",
+    "test:shell:fedora": "make pack && node tests/shell/fedora/run.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.15.0",
+    "eslint-plugin-sonarjs": "4.2.3",
+    "prettier": "3.9.10"
+  }
+}

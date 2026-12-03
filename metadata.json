@@ -1,0 +1,10 @@
+{
+  "name": "Drawing Mode Toggle",
+  "description": "Hides the mouse cursor while you draw with a stylus. On Wayland, Chromium and Electron apps show the cursor as soon as the pen touches the screen, even when the app hides it; drawing mode switches to a transparent cursor theme and brings yours back when it ends. Turn it on in Quick Settings or with Ctrl+Alt+D.",
+  "uuid": "drawing-mode-toggle@fyychs.org",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "url": "https://github.com/fyychs/GNOME-Drawing-Mode-Toggle",
+  "gettext-domain": "drawing-mode-toggle",
+  "settings-schema": "org.gnome.shell.extensions.drawing-mode-toggle",
+  "version-name": "1.0.5"
+}

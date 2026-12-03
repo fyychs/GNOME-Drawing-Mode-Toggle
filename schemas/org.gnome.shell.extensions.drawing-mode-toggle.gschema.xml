@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="drawing-mode-toggle">
+  <schema id="org.gnome.shell.extensions.drawing-mode-toggle" path="/org/gnome/shell/extensions/drawing-mode-toggle/">
+    <key name="toggle-shortcut" type="as">
+      <default>['&lt;Control&gt;&lt;Alt&gt;d']</default>
+      <summary>Shortcut for drawing mode</summary>
+      <description>The keyboard shortcut that turns drawing mode on or off anywhere on the desktop.</description>
+    </key>
+    <key name="previous-cursor-theme" type="s">
+      <default>'Adwaita'</default>
+      <summary>Cursor theme after drawing mode</summary>
+      <description>The cursor theme that comes back when drawing mode ends.</description>
+    </key>
+    <key name="show-indicator" type="b">
+      <default>true</default>
+      <summary>Show an icon in the top bar</summary>
+      <description>Whether the top bar shows a tablet icon while drawing mode is on.</description>
+    </key>
+  </schema>
+</schemalist>

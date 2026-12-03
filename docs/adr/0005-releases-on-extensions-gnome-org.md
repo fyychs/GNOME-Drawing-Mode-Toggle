@@ -1,0 +1,6 @@
+# 0005: Releases go to extensions.gnome.org; test builds stay private
+
+- **Status:** accepted, 2026-12-02; superseded by 0006 the same day, and in force again since 0007 superseded 0006
+- **Context:** S31 sends builds for people to a private shared folder, never to GitHub releases. A GNOME Shell extension has a channel of its own: extensions.gnome.org, from which the GNOME Extensions website and Extension Manager install it and keep it updated, after a person at GNOME has reviewed every version. Version 1.0.0 was a GitHub release.
+- **Decision:** We will publish releases on extensions.gnome.org, uploaded by hand after the release run (project rule 1). Test builds go to the private folder of S31. There are no GitHub releases. The README points people to extensions.gnome.org and, until the first version has passed review there, to installing from source.
+- **Consequences:** This departs from S31 for public releases only. extensions.gnome.org sets the integer `version` in `metadata.json` on upload; `version-name` stays the one version source (S4). Every release passes GNOME's review, which requires readable JavaScript (ADR 0004). The package check runs before either upload. The GitHub release v1.0.0 remains only in the private repository.

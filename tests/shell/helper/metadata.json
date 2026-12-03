@@ -1,0 +1,6 @@
+{
+  "name": "Drawing Mode Toggle smoke test helper",
+  "description": "Presses keys, opens Quick Settings and takes screenshots for tests/shell/smoke.js. Only ever installed in a test session.",
+  "uuid": "drawing-mode-toggle-smoke@tests",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"]
+}

@@ -1,0 +1,11 @@
+# Build output: builds go to dist/, never next to the sources (S31)
+/dist/
+*.shell-extension.zip
+schemas/gschemas.compiled
+
+# Development tools
+/node_modules/
+
+# Editors and systems
+.DS_Store
+*~
